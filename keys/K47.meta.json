@@ -1,0 +1,21 @@
+{
+  "key_id": "K47",
+  "generation": 1,
+  "salt": "f6127636f4f07da4584a50e060773f61",
+  "owner_name": "豆奶",
+  "owner_uid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6",
+  "base_fp": "3d6bbaab9402",
+  "server_repo": "lixinyu-husn/cloud-open-29",
+  "envelope": "keys/K47-gen1.enc",
+  "cron": "46 */2 * * *",
+  "concurrency_group": "eternal-K47",
+  "triad_group": "T16",
+  "triad_role": "B",
+  "peers": [
+    "K46",
+    "K48",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
